@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="grid-background"></div>
+        <div class="particles">
+            <div class="particle" style="left: 20%; top: 30%;"></div>
+            <div class="particle" style="left: 80%; top: 60%;"></div>
+            <div class="particle" style="left: 40%; top: 80%;"></div>
+            <div class="particle" style="left: 60%; top: 20%;"></div>
+            <div class="particle" style="left: 10%; top: 50%;"></div>
+            <div class="particle" style="left: 90%; top: 40%;"></div>
+            <div class="particle" style="left: 30%; top: 70%;"></div>
+            <div class="particle" style="left: 70%; top: 10%;"></div>
+        </div>
+        <div class="login-container" id="loginContainer">
+            <div class="login-header">
+                <h2>Bem-vindo</h2>
+                <p>Por favor, faça login para continuar</p>
+            </div>
+            <form id="loginForm" class="login-form">
+                <div class="form-group">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" id="loginEmail" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" id="loginPassword" placeholder="Senha" required>
+                    <i class="far fa-eye toggle-password" id="toggleLoginPassword"></i>
+                </div>
+                <div class="form-options">
+                    <label class="remember-me">
+                        <input type="checkbox" id="remember">
+                        <span>Lembrar-me</span>
+                    </label>
+                    <a href="#" class="forgot-password">Esqueceu a senha?</a>
+                </div>
+                <button type="submit" class="login-button">Entrar</button>
+                <div class="register-link">
+                    <p>Não tem uma conta? <a href="#" id="showRegister">Registre-se</a></p>
+                </div>
+            </form>
+        </div>
+
+        <div class="login-container" id="registerContainer" style="display: none;">
+            <div class="login-header">
+                <h2>Criar Conta</h2>
+                <p>Preencha os dados para se registrar</p>
+            </div>
+            <form id="registerForm" class="login-form">
+                <div class="form-group">
+                    <i class="fas fa-user"></i>
+                    <input type="text" id="registerName" placeholder="Nome completo" required>
+                </div>
+                <div class="form-group">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" id="registerEmail" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" id="registerPassword" placeholder="Senha" required>
+                    <i class="fas fa-eye toggle-password" id="toggleRegisterPassword"></i>
+                </div>
+                <div class="form-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" id="confirmPassword" placeholder="Confirmar senha" required>
+                    <i class="fas fa-eye toggle-password" id="toggleConfirmPassword"></i>
+                </div>
+                <div class="form-options">
+                    <label class="remember-me">
+                        <input type="checkbox" id="registerRemember">
+                        <span>Lembrar-me</span>
+                    </label>
+                </div>
+                <button type="submit" class="login-button">Criar Conta</button>
+                <div class="register-link">
+                    <p>Já tem uma conta? <a href="#" id="showLogin">Fazer login</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
